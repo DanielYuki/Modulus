@@ -84,10 +84,8 @@ Generate a complete, high-quality exam/study guide on the subject: '{input.subje
 ### RULES FOR ANSWER SHEET (GABARITO) (STRICT):
 1. The "Gabarito" section must contain ONLY the final answers.
 2. Do NOT include explanations, step-by-step solutions, or reasoning.
-3. Use a simple table format:
-   | 1 | 2 | 3 | 4 | 5 |
-   | answer | answer | answer | answer | answer |
-4. For multi-part questions (a, b, c), list all parts: "a) X, b) Y, c) Z"
+3. FORMATTING: You must use the 'multicols' and 'enumerate' environments.
+4. For multi-part questions (a, b, c), keep them on the same line: "\item a) 10J, b) 5m/s"
 
 ### CONTENT GUIDELINES:
 - **Strategy Box:** Keep the style, update content for the specific topic.
@@ -109,7 +107,7 @@ INSTRUCTIONS:
 2. Create EXACTLY {question_count} questions (numbered 1 to {question_count}).
 3. Do NOT add labels like "(Nível Básico)" or "(Vetorial)" before questions.
 4. Prefer text-based questions. Use TikZ only when essential.
-5. The Gabarito must be a simple table with ONLY the final answers, NO explanations.
+5. The Gabarito must use a LaTeX list inside 'multicols' (NO tables, NO explanations).
 
 TEMPLATE TO FILL:
 {input.template}
